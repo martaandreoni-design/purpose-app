@@ -221,21 +221,6 @@ Resolve these before generating the constitution (details in
 5. What is the responsibility split between Zustand, TanStack Query, SQLite
    and MMKV (and are all four needed)?
 
-## 10. Changes from the v0.4 document
-
-- Restructured: product intent stays here; feature detail, technical design
-  and compliance moved to `docs/`.
-- Sections renumbered. The original numbering skipped §4–5; references to the
-  missing §13.3 and §21 are resolved via `docs/open-questions.md`.
-- Drafting commentary in the original §13 removed.
-- Repeated cross-cutting rules (anonymous-user warnings, AI consent, manual
-  alternative) are defined once in `docs/product/requirements.md` and
-  referenced from feature specs.
-- Review additions are tagged `[REVIEW]` and do not count as decisions.
-- **Not included:** Appendix A (placeholder list of 100 values) is referenced
-  by the original document but is not in the PDF provided. Add it at
-  `content/core-values-v1` (or `docs/product/exercises/`) when available.
-
 ### Original → new section mapping
 
 | v0.4 section | New location |
