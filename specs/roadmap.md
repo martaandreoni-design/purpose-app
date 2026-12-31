@@ -51,7 +51,8 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
 - [ ] **8. Life stages.** People can swipe through 8 stages. *Needs: final stage
   names and ages, and a card colour with enough contrast.*
 - [ ] **9. Add an event.** The sheet opens, and the event is saved on the phone.
-  *Needs: a decision on extra encryption.*
+  *Needs: a decision on extra encryption, and the backup test on a real iPhone and
+  a real Android phone (sections 4 and 5 of the Phase 3 validation).*
 - [ ] **10. Change an event.** People can edit and delete. A kind message appears
   at 5 events per stage.
 - [ ] **11. Tips.** The "Reflection tip" and a short note on each stage open and

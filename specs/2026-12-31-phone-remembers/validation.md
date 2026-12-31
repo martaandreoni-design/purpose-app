@@ -64,6 +64,8 @@ adb -e shell wm density reset
 
 ## 4. Real Android phone: no backup
 
+**Skipped in Phase 3** (D065). Do it before Phase 9.
+
 **The idea.** We save "yes", make a backup, delete the app and install it again. Android
 then puts back what it finds in the backup. If the line says "no", our data was not in
 the backup.
@@ -147,6 +149,8 @@ If it says "no", the test itself does not work on this phone. The checks in 4.1 
 - [ ] `adb shell bmgr list transports` shows a `*` next to `BackupTransportService`.
 
 ## 5. Real iPhone: no backup
+
+**Skipped in Phase 3** (D065). Do it before Phase 9.
 
 **The idea.** We make a backup of the iPhone on the Mac. Then we look at the list of
 files in that backup. Our database must not be in it.
@@ -243,10 +247,10 @@ Look through the changed files in the pull request.
 
 ## 8. Ready to merge
 
-- [ ] All checks in sections 1 to 7 pass.
-- [ ] The results from both real phones are written at the end of this file.
-- [ ] The owner has seen the test line change and stay after a restart, on an iPhone and
-  on an Android phone.
+- [ ] All checks in sections 1 to 7 pass, except 4 and 5 (D065).
+- [ ] The results are written at the end of this file.
+- [ ] The owner has seen the test line change and stay after a restart, on the iPhone
+  simulator and on the Android emulator.
 - [ ] The owner knows the two open items in section 6 of `requirements.md`.
 - [ ] The documents in task group 8 of `plan.md` are updated.
 - [ ] Phase 3 is ticked off in `specs/roadmap.md`.
@@ -257,3 +261,36 @@ Look through the changed files in the pull request.
 
 **Not checked in this phase:** a real transfer between two iPhones, and a real iCloud
 backup. We test with a backup on the Mac.
+
+## Results
+
+**2026-12-31.** The owner skipped the real-phone tests (sections 4 and 5) for this
+phase. **So we have no proof yet on a real phone.**
+
+**iPhone simulator** (iPhone 17e, iOS 26.4):
+
+- The line went from "no" to "yes" after a tap, and stayed "yes" after a full restart.
+- The database stayed after installing the app again over the top.
+- The database folder carries the "do not back up" mark. No backup was made, so this
+  does not prove that the file stays out of one.
+
+**Android emulator** (Android 17), release build:
+
+- "yes" stayed after a restart and after installing over the top.
+- Everything fits a small screen. With very large text the line can still be read.
+
+| Backup test | With protection | Without protection |
+|---|---|---|
+| Normal backup (local test transport), delete, install | "no" | "yes" |
+| Phone-to-phone: is data copied? | No, nothing to copy | Yes, about 18 KB |
+| Phone-to-phone: line after install | "no" | "no" |
+
+- Normal backup is proven on the emulator.
+- Phone-to-phone is only partly proven: the restore fails on the emulator, also without
+  protection (error -1000).
+- In the first run, two steps showed "yes" where we expected "no": a fresh install, and
+  the phone-to-phone reinstall. The uninstall messages were hidden, so the cause is not
+  known. Later runs did not repeat it.
+- Not tested: Android-to-iPhone transfer (Q32).
+
+**Not checked:** TalkBack.
