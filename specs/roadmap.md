@@ -35,8 +35,9 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
   checks run on every change.
 - [x] **2. It looks like us.** Colours, fonts and spacing come from Figma. One
   sample screen shows a title, text and a button.
-- [ ] **3. The phone remembers.** The database saves one setting and survives a
-  restart. We prove on real phones that it stays out of backups.
+- [x] **3. The phone remembers.** The database saves one setting and survives a
+  restart. We prove on real phones that it stays out of backups. *The real-phone
+  proof is still open. It must pass before Phase 9 (D065).*
 - [ ] **4. Welcome.** The 4 Figma screens work. They appear on first launch only.
   Remove the test line from Phase 3.
 - [ ] **5. Content files.** The journey lives in JSON. A check stops broken
