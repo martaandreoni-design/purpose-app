@@ -47,6 +47,20 @@ When documents disagree, the higher one wins, and the conflict must be reported:
 7. `docs/architecture/proposed-architecture.md` — technical starting hypotheses only.
 8. `docs/source/requirements-v0.4.pdf` — historical reference.
 
+## The Figma design
+
+The owner said this on 2026-12-31:
+
+- Always follow the Figma file: its layout, its illustrations and its copy. The
+  copy in the specs and docs is only a reference. Where the words differ, Figma
+  wins. If Figma clashes with a product rule, such as an age range or a limit,
+  stop and ask.
+- Every element of a Figma screen must fit on the phone screen without scrolling.
+  Adapt the spacing and the picture size to the phone.
+- A screen scrolls only if it also holds more than one screen of content in Figma.
+  The one exception is a fallback: when text cannot fit, for example with large
+  text, the screen may scroll, so that nothing is out of reach.
+
 ## Rules
 
 - Technical proposals in these documents are **starting hypotheses**, not

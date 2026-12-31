@@ -39,27 +39,31 @@ styles, spaces and corners. Screens take their values from it.
 3. **One button.** It is the big violet button from Figma ("Button / Core",
    Primary, Big).
 4. **One sample screen.** It replaces the plain screen from Phase 1.
+5. **One picture.** The rainbow from the first Welcome screen.
 
 ### The sample screen
 
-It looks like the first Welcome screen in Figma, without the picture. See
-`.claude/skills/figma-ui/references/screens/welcome-0.png`.
+It is the first Welcome screen in Figma ("Welcome screen 0", node 95:694), with
+its picture and its words. The owner asked for this on 2026-12-31. Before, the
+screen had other words and no picture.
 
 | Part | Content | Look (names from `tokens.md`) |
 |---|---|---|
 | Background | – | Colour `yellow`, Light |
-| Title | My Purposeful Life | Style Display, colour `violet`, left aligned |
-| Text | Find out who you are, and then change your life and career step by step. | Style Body, colour `muted`, left aligned |
-| Button | Let's start | Fill `violet`, text Strong in `canvas`, centred |
+| Picture | Illustration / Rainbow | Up to 346 wide, centred. Smaller on small phones |
+| Title | Design a meaningful life | Style Display, colour `violet`, left aligned |
+| Text | Welcome to this deeply transforming journey designed to change your life and career into one full of purpose! (new line) This app offers you the most effective coaching methods right in your pocket. | Style Body, colour `muted`, left aligned |
+| Button | What to expect? | Fill `violet`, text Strong in `canvas`, centred |
 
-The text comes from our mission, rewritten to say "you". The words on the button
-are only an example `[PROPOSED]`. All of it goes away in Phase 4.
+Phase 4 adds the other three Welcome screens.
 
 ### Rules for the screen
 
 - The title is marked as a heading for screen readers.
+- The picture is only decoration. Screen readers skip it.
 - All text grows when the person chooses larger text on their phone.
-- The screen scrolls when the content does not fit.
+- Everything fits on one screen, also on a small phone. The picture and the gaps
+  shrink. It scrolls only when the text cannot fit, for example with large text.
 - Nothing hides behind the camera, the clock or the edges of the screen.
 
 ### Rules for the button
@@ -75,8 +79,8 @@ are only an example `[PROPOSED]`. All of it goes away in Phase 4.
 
 | Not in this phase | When |
 |---|---|
-| Pictures and icons | The first phase that shows one |
-| The real Welcome texts and the 4 screens | Phase 4 |
+| Other pictures, and icons | The first phase that shows one |
+| The other 3 Welcome screens, and showing them only on first launch | Phase 4 |
 | Other buttons: secondary, small, disabled, green | When a screen needs them |
 | Shadows | When a screen needs them |
 | Other components, such as cards and pills | When a screen needs them |
@@ -92,9 +96,10 @@ The owner confirmed these on 2026-12-31:
 
 | Decision | Reason |
 |---|---|
-| The sample screen shows **the app name, one sentence and one button**. | It proves the look with little work. |
+| The sample screen shows **a title, a text and one button**. | It proves the look with little work. |
 | We add **three free packages**: `expo-font`, `@expo-google-fonts/fraunces` and `@expo-google-fonts/manrope`. | We do not have to manage font files by hand. |
 | The fonts are **built into the app**. | They work offline and show at once. |
+| The sample screen uses **the picture and words of Figma's first Welcome screen**. | It shows the real design. |
 | We check on **the iPhone simulator, the Android emulator and a real Android phone**. | The same as Phase 1. |
 
 These come from `specs/tech-stack.md`:
@@ -106,6 +111,8 @@ These come from `specs/tech-stack.md`:
 
 These are small technical choices. The owner can still change them:
 
+- The picture is saved as PNG in three sizes, made from the Figma SVG. So we
+  need no package to draw SVG.
 - The theme is `src/theme.ts`. The button is `src/components/Button.tsx`.
 - We include only the four font weights that our text styles use: Fraunces 400 and
   600, and Manrope 400 and 700. Two details in Figma need Manrope 300 and 800. We

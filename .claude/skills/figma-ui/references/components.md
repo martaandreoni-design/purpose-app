@@ -13,7 +13,7 @@ Padding is written vertical / horizontal.
 
 | Component | Node | Variants and size | Code |
 |---|---|---|---|
-| Button / Core | 20:40 | Style Primary, Secondary. Size Small 32 high, Big 48 high. Width Hug, Fill | – |
+| Button / Core | 20:40 | Style Primary, Secondary. Size Small 32 high, Big 48 high. Width Hug, Fill | `src/components/Button.tsx` (Primary Big only) |
 | Text button | 23:133 | Icon left, right, none. 28 high | – |
 | Icon button | 99:2662 | 45 × 45 round | – |
 
@@ -179,7 +179,7 @@ are square (240) and see-through. Copy them into the app when a screen needs one
 
 | Picture | Node | File | Used on | Code |
 |---|---|---|---|---|
-| Illustration / Rainbow | 94:28 | rainbow.svg | Welcome 0 | – |
+| Illustration / Rainbow | 94:28 | rainbow.svg | Welcome 0 | `assets/illustrations/rainbow*.png`, used in `app/index.tsx` |
 | Illustration / Coral | 94:238 | coral.svg | Welcome 1, success | – |
 | Illustration / Sea sun | 94:200 | sea-sun.svg | Welcome 2 | – |
 | Illustration / Eye | 90:66 | eye.svg | Welcome 3 | – |

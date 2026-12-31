@@ -29,14 +29,15 @@ If a check fails, do not merge. Fix the problem, then repeat that check.
 
 ## 2. iPhone simulator
 
-Run `npm run ios`. Compare the app with the picture. Our screen has no illustration,
-and its words are different.
+Run `npm run ios`. Compare the app with the picture. The picture
+and the words are the same.
 
 - [ ] The background is a warm off-white, not pure white.
-- [ ] The title "My Purposeful Life" is violet. Its letters have small feet
+- [ ] The rainbow picture is above the title. Its large shape is light violet.
+- [ ] The title "Design a meaningful life" is violet. Its letters have small feet
   (serifs), as in the picture.
-- [ ] The sentence is grey. Its letters have no feet.
-- [ ] The button "Let's start" is violet with round ends and light, bold text.
+- [ ] The text is grey. Its letters have no feet.
+- [ ] The button "What to expect?" is violet with round ends and light, bold text.
 - [ ] The button looks a little lighter while you press it. Nothing else happens.
 - [ ] After you close the app fully and open it again, the right fonts show at once.
 
@@ -55,7 +56,7 @@ adb -e shell wm size 1080x1920
 adb -e shell wm density 480
 ```
 
-- [ ] All text can be read, and the button can be reached. Nothing is cut off.
+- [ ] Everything shows at once, without scrolling. Nothing is cut off.
 
 Then set it back:
 
@@ -88,7 +89,7 @@ Do this on the real Android phone, and on the iPhone simulator where you can.
   scroll to the button. A long word may break onto a second line. No letter may be
   cut off.
 - [ ] TalkBack (the Android screen reader) reads the title as a heading, then the
-  sentence, then "Let's start" as a button.
+  text, then "What to expect?" as a button. It skips the picture.
 - [ ] When the phone is in dark mode, the screen looks the same as before.
 
 ## 6. Privacy and scope

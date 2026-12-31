@@ -81,3 +81,4 @@ Status values: `Decided` · `Proposed` · `Assumption` · `Open` · `Future` ·
 | D059 | Server-side field-level encryption of free text | Open | v0.4 §15 |
 | D060 | GitHub Actions, Jest, React Native Testing Library | Decided | Owner, 2026-12-31 |
 | D061 | EAS, Maestro, Sentry | Proposed | Finalise during setup |
+| D062 | Fraunces and Manrope are built into the app, with `expo-font` and the two `@expo-google-fonts` packages | Decided | Owner, 2026-12-31 |

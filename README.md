@@ -26,7 +26,8 @@ Then run these commands from the top folder:
 - `npm start` starts the development server, which is enough after you change only TypeScript files.
 - `npm run check` checks the types and code style, and runs the tests.
 
-Build again after you change `app.json` or add a package with native code.
+Build again after you change `app.json` or add a package with native code. After a
+change in `app.json`, first run `npx expo prebuild --clean`.
 
 To run the app on a real Android phone, turn on **USB debugging** in the
 developer options of the phone. Connect it with a USB cable, then run

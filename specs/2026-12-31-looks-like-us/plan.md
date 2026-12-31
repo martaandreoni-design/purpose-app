@@ -123,28 +123,29 @@ no difference.
 ## 4. Build the sample screen
 
 1. Change `app/index.tsx`. Use the content and look from section 3 of
-   `requirements.md`.
+   `requirements.md`. Save the picture as `assets/illustrations/rainbow.svg`, and
+   as PNG at 346, 692 and 1038 (`rainbow.png`, `@2x`, `@3x`).
 2. Put the content in a `ScrollView` inside the `SafeAreaView`. Set `flexGrow: 1` on
-   its content, so that a short screen can scroll and a tall one is filled.
-3. Lay it out like this:
-   - 48 free on the left and right of the title and text
-   - 16 between the title and the text
-   - the title and text in the middle of the free height
-   - the button below them, near the bottom and centred, with at least 32 above it
-     and 24 below it
+   its content. It only scrolls when the text cannot fit.
+3. Lay it out so that everything fits on one screen:
+   - the picture gets most of the free height, up to 346
+   - 16 between the picture, the title and the text
+   - 48 free left and right of the words, 32 on phones narrower than 380
+   - the button below, with 16 to 64 above it and 16 to 48 below it
 4. Keep `accessibilityRole="header"` on the title.
 5. Give the button an `onPress` that does nothing. Add a short comment that Phase 4
    replaces this screen.
 
 **Done when:** the screen shows on the iPhone simulator and on the Android emulator,
-and it looks like `welcome-0.png` without the picture.
+and it looks like `welcome-0.png`.
 
 ## 5. Add the tests
 
 1. Update `__tests__/index.test.tsx`. It checks that the screen has:
-   - a heading "My Purposeful Life"
-   - the sentence
-   - a button called "Let's start".
+   - the picture
+   - a heading "Design a meaningful life"
+   - the text
+   - a button called "What to expect?".
 2. Create `__tests__/Button.test.tsx`. It checks that a tap calls `onPress` once.
 3. Create `__tests__/theme.test.ts`. For each text style in the theme, it checks that
    `app.json` lists that font and weight for Android, and the same file for iOS. It

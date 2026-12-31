@@ -41,6 +41,7 @@ Screens -> Data functions -> SQLite
 | Framework | Expo and React Native | One codebase for both phones |
 | Language | TypeScript, strict mode | Finds mistakes early. Also used on the server. |
 | Navigation | Expo Router | Comes with Expo. One file per screen. |
+| Fonts | expo-font and `@expo-google-fonts` | Fraunces and Manrope are built in. They work offline. |
 | Data checks | Zod `[PROPOSED]` | One way to check content, saved data and AI replies |
 | Screen state | React's own tools | Enough for one path |
 | Reminders | expo-notifications `[PROPOSED]` | Works on the phone, with no server |

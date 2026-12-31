@@ -54,6 +54,9 @@ Not read, because no MVP screen needs them: Slider 62:757, Radio 62:597, and the
 details of Progress 54:298. The values we have for radio and progress come from the
 sheet and modal that use them.
 
+Read again on 2026-12-31: Welcome 0 (95:694). The rainbow's large shape had changed
+from peach to violetSoft. The other saved pictures were not checked again.
+
 ## When the owner changes Figma
 
 Ask which page changed and read only that one. Update the saved files and the date.
