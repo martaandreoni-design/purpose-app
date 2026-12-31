@@ -13,7 +13,7 @@ Padding is written vertical / horizontal.
 
 | Component | Node | Variants and size | Code |
 |---|---|---|---|
-| Button / Core | 20:40 | Style Primary, Secondary. Size Small 32 high, Big 48 high. Width Hug, Fill | – |
+| Button / Core | 20:40 | Style Primary, Secondary. Size Small 32 high, Big 48 high. Width Hug, Fill | `src/components/Button.tsx` (Primary Big only) |
 | Text button | 23:133 | Icon left, right, none. 28 high | – |
 | Icon button | 99:2662 | 45 × 45 round | – |
 
@@ -21,8 +21,9 @@ Padding is written vertical / horizontal.
   **Small:** padding 4/12, gap 8, text Small strong.
 - **Primary:** fill in the family colour, text canvas. **Secondary:** fill canvas,
   1 wide outline and text in the family colour.
-- Figma has no pressed or disabled button. Our proposal until the owner draws them: pressed is
-  opacity 0.85; disabled is fill `disabled` with muted text, as the text field does.
+- Figma has no pressed or disabled button. Pressed, confirmed by the owner on 2026-12-31:
+  opacity 0.85 on iPhone, a `violetSoft` ripple on Android. Disabled is our proposal until
+  the owner draws it: fill `disabled` with muted text, as the text field does.
 - **Text button:** padding 4, gap 4, text Action in violet, icon 18 in violet.
 - **Icon button:** white circle, black icon 24. Inside a card it has a 1 wide border.
 - **Actions bar** is a pattern, not a component: Secondary and Primary Big side by
@@ -179,7 +180,7 @@ are square (240) and see-through. Copy them into the app when a screen needs one
 
 | Picture | Node | File | Used on | Code |
 |---|---|---|---|---|
-| Illustration / Rainbow | 94:28 | rainbow.svg | Welcome 0 | – |
+| Illustration / Rainbow | 94:28 | rainbow.svg | Welcome 0 | `assets/illustrations/rainbow*.png`, used in `app/index.tsx` |
 | Illustration / Coral | 94:238 | coral.svg | Welcome 1, success | – |
 | Illustration / Sea sun | 94:200 | sea-sun.svg | Welcome 2 | – |
 | Illustration / Eye | 90:66 | eye.svg | Welcome 3 | – |

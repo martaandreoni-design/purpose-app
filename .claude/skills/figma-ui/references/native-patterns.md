@@ -146,10 +146,11 @@ The common widths. Figma is drawn at 393.
 - Lay out with flex, `maxWidth` and `aspectRatio`. A width copied from Figma, such
   as 340, is really "the screen minus its edges".
 - Size from `useWindowDimensions`, so rotation and split screen work.
-- Every screen scrolls when it must. The Actions bar stays at the bottom, above the
+- A screen that fits in Figma must fit on the phone. Keep a `ScrollView` with
+  `flexGrow: 1` only as a fallback for large text. The Actions bar stays at the bottom, above the
   safe area: `paddingBottom: Math.max(insets.bottom, 16)`.
-- Illustrations: width up to 346 and at most about 40% of the window height, so the
-  button stays visible on short phones.
+- Illustrations: up to 346. Give them the free height, so they shrink on short
+  phones. `app/index.tsx` shows how.
 - From 600 wide, keep content at 560 at most, centred. `[PROPOSED]`: tablets are
   not designed in Figma.
 - `app.json` asks for portrait, but Android 16 ignores that on screens of 600 and

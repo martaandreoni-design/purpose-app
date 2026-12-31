@@ -11,8 +11,9 @@ right component fast, and stops you from inventing a second design system.
 
 Two rules settle most questions:
 
-- **Figma leads on look and layout.** Colours, type, spacing, shapes, and which
-  component is used where.
+- **Figma leads on look, layout, pictures and words.** Colours, type, spacing,
+  shapes, illustrations, copy, and which component is used where. The copy in
+  `specs/` and `docs/` is only a reference.
 - **The platform leads on behaviour.** Back, tabs, sheets, keyboard, scrolling,
   safe areas, text size and screen readers. People already know how their phone
   works, so a pretty copy of a native control that behaves differently is a bug.
@@ -74,7 +75,11 @@ guessed value looks finished, so nobody notices that it is wrong.
   dialogs, lists and inputs.
 - Cover the states a finger can cause: default, pressed, disabled, and selected
   or focused where they apply. Figma's "Hover" states are for the web; skip them.
-- Let content set the height. Figma frames are 393 × 852, but phones are not.
+- Figma frames are 393 × 852, but phones are not. Fit every element of the frame
+  on the screen: let gaps and pictures shrink first. Scroll only if the Figma screen
+  holds more than one screen of content, or as a fallback for large text.
+- Saved copy and pictures can be out of date. Before you build a screen, read its
+  node in Figma once (one read).
 - Adding a package needs the owner's yes, as `specs/tech-stack.md` says.
 
 ### 4. Check it

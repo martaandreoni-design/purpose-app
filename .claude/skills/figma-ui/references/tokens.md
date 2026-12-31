@@ -1,7 +1,9 @@
 # Tokens
 
+In code, these values are in `src/theme.ts` (without shadows). Keep the two the same.
+
 Read from the Figma variables on 2026-12-31. Light mode only; dark mode is out of
-the MVP. Phase 2 of the roadmap turns this into the `theme` file.
+the MVP.
 
 ## Colours
 

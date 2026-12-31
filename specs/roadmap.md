@@ -33,7 +33,7 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
 
 - [x] **1. The app starts.** An empty app opens on iOS and Android. Automatic
   checks run on every change.
-- [ ] **2. It looks like us.** Colours, fonts and spacing come from Figma. One
+- [x] **2. It looks like us.** Colours, fonts and spacing come from Figma. One
   sample screen shows a title, text and a button.
 - [ ] **3. The phone remembers.** The database saves one setting and survives a
   restart. We prove on real phones that it stays out of backups.
