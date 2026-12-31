@@ -18,6 +18,7 @@
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
       "predictiveBackGestureEnabled": false,
+      "allowBackup": false,
       "package": "com.mypurposefullife.app"
     },
     "scheme": "purposeapp",
@@ -70,7 +71,9 @@
             ]
           }
         }
-      ]
+      ],
+      "expo-sqlite",
+      "./plugins/withNoBackup"
     ],
     "web": {
       "favicon": "./assets/favicon.png"

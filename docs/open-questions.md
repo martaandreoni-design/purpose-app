@@ -60,6 +60,14 @@ Supabase logs are stored in the EU.
 | Q19 | Hamburger-menu contents move to the You tab? `[ASSUMPTION]` | `navigation.md` |
 | Q20 | Which NFR thresholds are hard acceptance gates vs aspirational targets (cold start 2.5 s, 60 fps, 500 ms autosave)? | `requirements.md` §6 |
 
+Added by Phase 3 (`specs/2026-12-31-phone-remembers/`):
+
+| ID | Question | Needed by |
+|---|---|---|
+| Q30 | `[OPEN]` Does a direct iPhone-to-iPhone transfer copy files marked "do not back up"? Until we know, we must not claim that it never does. | Phase 13 |
+| Q31 | `[OPEN]` Extra encryption of the phone database, with a key that never leaves the phone? The owner decides. | Before Phase 9 |
+| Q32 | `[OPEN]` Android's guide asks for `<platform-specific-params>` (with the Apple Team ID) in the Android-to-iPhone transfer rules. We have no Team ID, so our rules leave it out. It is not tested how Android 16 QPR2 reads this. | Before testers (Phase 40) |
+
 ## C. Can wait for the relevant feature spec
 
 | ID | Question |

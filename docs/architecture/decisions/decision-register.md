@@ -82,3 +82,5 @@ Status values: `Decided` · `Proposed` · `Assumption` · `Open` · `Future` ·
 | D060 | GitHub Actions, Jest, React Native Testing Library | Decided | Owner, 2026-12-31 |
 | D061 | EAS, Maestro, Sentry | Proposed | Finalise during setup |
 | D062 | Fraunces and Manrope are built into the app, with `expo-font` and the two `@expo-google-fonts` packages | Decided | Owner, 2026-12-31 |
+| D063 | Our own small add-on keeps the database out of iPhone backups. A config plugin does the same on Android. | Decided | Owner, 2026-12-31 |
+| D064 | No extra encryption of the phone database in Phase 3. Decide again before Phase 9. | Decided | Owner, 2026-12-31 |

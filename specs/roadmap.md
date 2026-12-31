@@ -38,6 +38,7 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
 - [ ] **3. The phone remembers.** The database saves one setting and survives a
   restart. We prove on real phones that it stays out of backups.
 - [ ] **4. Welcome.** The 4 Figma screens work. They appear on first launch only.
+  Remove the test line from Phase 3.
 - [ ] **5. Content files.** The journey lives in JSON. A check stops broken
   content.
 - [ ] **6. Home.** Home shows the 5 paths, and the Path and You tabs. Four paths
@@ -50,6 +51,7 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
 - [ ] **8. Life stages.** People can swipe through 8 stages. *Needs: final stage
   names and ages, and a card colour with enough contrast.*
 - [ ] **9. Add an event.** The sheet opens, and the event is saved on the phone.
+  *Needs: a decision on extra encryption.*
 - [ ] **10. Change an event.** People can edit and delete. A kind message appears
   at 5 events per stage.
 - [ ] **11. Tips.** The "Reflection tip" and a short note on each stage open and
@@ -58,6 +60,7 @@ follows the privacy checklist in `tech-stack.md`, and the owner has seen it.
   after a forced close. *Needs: how many events complete the exercise.*
 - [ ] **13. Honest storage note.** Before the first entry, the app says that
   answers live only on this phone.
+  *Needs: what we can say about iPhone-to-iPhone transfer.*
 
 ## C. Exercise 2: Your values
 
