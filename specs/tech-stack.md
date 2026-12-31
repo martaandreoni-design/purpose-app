@@ -90,10 +90,13 @@ Rules:
 
 ### Keep it out of backups
 
-- **iPhone:** mark the database folder as "do not back up". Expo may not have a
-  setting for this, so we may need a small native add-on. `[PROPOSED]`
+- **iPhone:** our own small add-on (`modules/no-backup/`) marks the database
+  folder as "do not back up", each time before the database opens. If the mark
+  fails, the database does not open. Apple gives no guarantee: it calls the mark
+  guidance, not a promise.
 - **Android:** turning off backup is not enough. Android 12 and newer can still
-  copy data straight to a new phone. We need extra rules to block that too.
+  copy data straight to a new phone. `"allowBackup": false` and the rules from
+  `plugins/withNoBackup.js` keep all app data out of both.
 - **Proof:** test this on real phones. Do not rely on settings alone.
 
 Extra encryption of the phone database is `[OPEN]`. At first we rely on the

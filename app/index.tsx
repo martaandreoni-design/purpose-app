@@ -1,7 +1,9 @@
+import { useEffect, useState } from 'react';
 import { Image, ScrollView, StyleSheet, Text, useWindowDimensions, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 
 import { Button } from '../src/components/Button';
+import { getWelcomeSeen, saveWelcomeSeen } from '../src/data/settings';
 import { colors, space, text } from '../src/theme';
 
 // The first Welcome screen from Figma. Phase 4 adds the other three.
@@ -10,6 +12,24 @@ export default function Index() {
   const { width } = useWindowDimensions();
   // Narrow phones get smaller side gaps, so the title stays on two lines.
   const sideSpace = width < 380 ? space.s32 : space.s48;
+
+  // The test line of Phase 3. Phase 4 removes it. Nothing shows until we know the answer.
+  const [saved, setSaved] = useState<'yes' | 'no' | 'error'>();
+
+  useEffect(() => {
+    getWelcomeSeen().then(
+      // A tap may have answered first, so keep what is there.
+      (seen) => setSaved((current) => current ?? (seen ? 'yes' : 'no')),
+      () => setSaved('error'),
+    );
+  }, []);
+
+  function save() {
+    saveWelcomeSeen().then(
+      () => setSaved('yes'),
+      () => setSaved('error'),
+    );
+  }
 
   return (
     <SafeAreaView style={styles.screen}>
@@ -37,7 +57,8 @@ export default function Index() {
         <View style={styles.aboveButton} />
         <View style={styles.actions}>
           {/* There is no next screen yet. */}
-          <Button label="What to expect?" onPress={() => {}} />
+          <Button label="What to expect?" onPress={save} />
+          {saved && <Text style={styles.testLine}>Saved on this phone: {saved}</Text>}
         </View>
         <View style={styles.belowButton} />
       </ScrollView>
@@ -87,6 +108,11 @@ const styles = StyleSheet.create({
   actions: {
     alignItems: 'center',
     paddingHorizontal: space.s24,
+    gap: space.s8,
+  },
+  testLine: {
+    ...text.small,
+    color: colors.muted,
   },
   belowButton: {
     flexGrow: 1,
