@@ -72,7 +72,7 @@ Phase 4 adds the other three Welcome screens.
 - Screen readers say its name and that it is a button.
 - It shows that it is being pressed. Figma does not draw this, so we suggest:
   slightly see-through on iPhone (opacity 0.85), and the usual Android ripple in
-  light violet on Android. `[PROPOSED]`
+  light violet on Android. The owner confirmed this on 2026-12-31.
 - **A tap does nothing else.** There is no next screen yet.
 
 ## 4. What we do not build

@@ -21,8 +21,9 @@ Padding is written vertical / horizontal.
   **Small:** padding 4/12, gap 8, text Small strong.
 - **Primary:** fill in the family colour, text canvas. **Secondary:** fill canvas,
   1 wide outline and text in the family colour.
-- Figma has no pressed or disabled button. Our proposal until the owner draws them: pressed is
-  opacity 0.85; disabled is fill `disabled` with muted text, as the text field does.
+- Figma has no pressed or disabled button. Pressed, confirmed by the owner on 2026-12-31:
+  opacity 0.85 on iPhone, a `violetSoft` ripple on Android. Disabled is our proposal until
+  the owner draws it: fill `disabled` with muted text, as the text field does.
 - **Text button:** padding 4, gap 4, text Action in violet, icon 18 in violet.
 - **Icon button:** white circle, black icon 24. Inside a card it has a 1 wide border.
 - **Actions bar** is a pattern, not a component: Secondary and Primary Big side by
